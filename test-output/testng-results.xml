@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Checking cart size...]]>
+    </line>
+    <line>
+      <![CDATA[Cart contains 3 items successfully]]>
+    </line>
+    <line>
+      <![CDATA[Checking if Laptop exists in cart...]]>
+    </line>
+    <line>
+      <![CDATA[Laptop found in cart]]>
+    </line>
+    <line>
+      <![CDATA[Adding Headphones to cart...]]>
+    </line>
+    <line>
+      <![CDATA[Headphones added successfully]]>
+    </line>
+    <line>
+      <![CDATA[Removing Mouse from cart...]]>
+    </line>
+    <line>
+      <![CDATA[Mouse removed successfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-05-08T01:33:06 EEST" name="Shopping Cart Suite" finished-at="2026-05-08T01:33:06 EEST" duration-ms="89">
+    <groups>
+    </groups>
+    <test started-at="2026-05-08T01:33:06 EEST" name="Cart Test" finished-at="2026-05-08T01:33:06 EEST" duration-ms="89">
+      <class name="ShoppingCartTest.ShoppingCartTest">
+        <test-method signature="checkCartSize()[pri:1, instance:ShoppingCartTest.ShoppingCartTest@7ec7ffd3]" started-at="2026-05-08T01:33:06 EEST" name="checkCartSize" finished-at="2026-05-08T01:33:06 EEST" duration-ms="17" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Checking cart size...]]>
+            </line>
+            <line>
+              <![CDATA[Cart contains 3 items successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- checkCartSize -->
+        <test-method signature="checkProductExists()[pri:2, instance:ShoppingCartTest.ShoppingCartTest@7ec7ffd3]" started-at="2026-05-08T01:33:06 EEST" name="checkProductExists" finished-at="2026-05-08T01:33:06 EEST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Checking if Laptop exists in cart...]]>
+            </line>
+            <line>
+              <![CDATA[Laptop found in cart]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- checkProductExists -->
+        <test-method signature="addNewProduct()[pri:3, instance:ShoppingCartTest.ShoppingCartTest@7ec7ffd3]" started-at="2026-05-08T01:33:06 EEST" name="addNewProduct" finished-at="2026-05-08T01:33:06 EEST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Adding Headphones to cart...]]>
+            </line>
+            <line>
+              <![CDATA[Headphones added successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addNewProduct -->
+        <test-method signature="removeProduct()[pri:4, instance:ShoppingCartTest.ShoppingCartTest@7ec7ffd3]" started-at="2026-05-08T01:33:06 EEST" name="removeProduct" finished-at="2026-05-08T01:33:06 EEST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Removing Mouse from cart...]]>
+            </line>
+            <line>
+              <![CDATA[Mouse removed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- removeProduct -->
+      </class> <!-- ShoppingCartTest.ShoppingCartTest -->
+    </test> <!-- Cart Test -->
+  </suite> <!-- Shopping Cart Suite -->
+</testng-results>
